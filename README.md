@@ -1,3 +1,5 @@
+<img width="1700" height="1078" alt="image" src="https://github.com/user-attachments/assets/98792584-ded6-4987-9edc-d927d9e942c1" />
+
 # Battle-of-Bots
 code and description of Battle bot from our Akiba team
 # Akiba Bot — 1.5 kg Combat Robot
